@@ -230,6 +230,17 @@
     padding:8px 14px;font-family:sans-serif;font-size:17px;font-weight:800;user-select:all;
   }
 
+  .other-sites{margin-top:22px;padding-top:20px;border-top:1px dashed #cbb677}
+  .other-sites h3{margin:0;font-size:18px;font-weight:700;color:#8a6d2f;line-height:1.5}
+  .other-sites p{margin:4px 0 0;font-family:sans-serif;font-size:14.5px;color:#5c5138;line-height:1.7}
+  .site-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .site-link{
+    display:flex;align-items:center;justify-content:center;gap:6px;min-height:56px;
+    padding:12px 10px;background:#fff;border:1.5px solid #a98a45;border-radius:12px;
+    text-decoration:none;font-family:sans-serif;font-weight:800;font-size:16px;color:#8a6d2f;line-height:1.4;
+  }
+  .site-link .ext{font-size:14px}
+
   footer{text-align:center;padding:30px 16px 10px;font-family:sans-serif;font-size:13px;color:#5c5138;line-height:1.8}
   footer .warn{color:#c6006d;font-weight:700;margin-top:4px}
 
@@ -284,6 +295,7 @@
     .contact h2{font-size:21px}
     .contact .lead{font-size:15.5px}
     .cta{font-size:17.5px}
+    .site-links{grid-template-columns:1fr}
     .bottom-bar a{font-size:17px}
   }
   @media (prefers-reduced-motion:reduce){
@@ -578,6 +590,15 @@
     <button type="button" class="copy-link" id="copy-email">メールが開かない場合はこちら（アドレスのコピー）</button>
     <p class="copy-done" id="copy-done">コピーしました。メールアプリに貼り付けてお送りください。件名は「求人への応募・相談」でお願いします。</p>
     <p class="copy-fallback" id="copy-fallback">下のアドレスをコピーして、お使いのメールアプリから直接お送りください。件名は「求人への応募・相談」でお願いします。<br><code>seisen.sapporo1@gmail.com</code></p>
+
+    <div class="other-sites">
+      <h3>他の求人サイトでも掲載中です</h3>
+      <p><span class="nb">バニラ求人・ガールズヘブン求人にも</span><span class="nb">当店の求人情報を掲載しています。</span><br><span class="nb">あわせてご覧ください。</span></p>
+      <div class="site-links">
+        <a class="site-link" href="https://hokkaido-tohoku.qzin.jp/seisensapporo/" target="_blank" rel="noopener">バニラ求人で見る<span class="ext" aria-hidden="true">↗</span></a>
+        <a class="site-link" href="https://www.girlsheaven-job.net/hokkaido/ma-116/sa-1/seisenzyukuzyo-s/" target="_blank" rel="noopener">ガールズヘブン求人で見る<span class="ext" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </div>
 
 </main>
